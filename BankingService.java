@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-// User-defined exception
+
 class InvalidChoiceException extends Exception {
     public InvalidChoiceException(String msg) {
         super(msg);
